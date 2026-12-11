@@ -1,0 +1,2 @@
+project_id,scene_id,shot_id,timecode,character_ids,reference_assets,outfit,palette,expression,pose,screen_position,facing_direction,props,background,lighting,camera,screen_direction,previous_scene_state,next_scene_state,continuity_risks,audit_status,notes
+PROJECT-001,SC01,SH01,00:00-00:03,FATHER-001;DAUGHTER-001,father.png;daughter.png,approved outfits,olive green;coral pink,curious;explaining,POSE-01;POSE-04,left;right,toward camera,TBD,classroom,TBD,medium two-shot,left to right,opening setup,question posed,verify height ratio,REVIEW,Example row; replace TBD values
