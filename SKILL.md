@@ -53,7 +53,7 @@ Routing rules:
 1. Before writing prompts for any shot with recurring characters, load `character-locks.md` and pick the right lock: Full for hero frames and first generations, Compact for repeated prompts, Hard Constraints for corrections and image-to-video, Duo when two characters share a frame.
 2. For an end-to-end request, follow the module order below and load each reference when its module starts.
 3. When a character has no approved Character Bible record, create one (or ask the user) before generating prompts. Never invent immutable traits; mark unknowns as TBD.
-4. If the style names in this file and a reference file differ, use the style the user approved; if none is approved, ask once or state the assumed default.
+4. For any style wording, use the recipe in `prompt-recipes.md`. If the user has not approved a style, ask once or state the assumed default.
 5. Treat the repository files as the source of truth. Do not modify them without the user's explicit approval.
 
 ## Workflow selection
@@ -154,13 +154,7 @@ Create an edit decision list:
 Default export: MP4, H.264, 1080x1920, 9:16, 24/30 fps. Confirm platform requirements before claiming these are optimal for a specific service.
 
 ## Visual style recipes
-Translate style names into concrete attributes:
-- Paper-cut/origami: layered paper, folded geometry, visible paper fibers, soft cast shadows, clean cut edges, handcrafted depth.
-- Wool felt: fuzzy fibers, stitched seams, soft rounded forms, tactile felt surfaces, warm diffused light.
-- Stickman: simple line limbs, readable silhouette, minimal facial marks, clean flat backgrounds.
-- 2D cartoon: clean outlines, expressive poses, controlled cel shading, simplified shapes.
-- 3D cartoon: appealing rounded forms, soft materials, expressive rig-like posing, cinematic but child-friendly lighting.
-Use the selected style consistently for characters, props, and backgrounds.
+All style wording (Paper-cut origami, Wool felt, Stickman, 2D cartoon, 3D cartoon, Whiteboard) is defined in `prompt-recipes.md`. Translate the user's style name into the matching recipe there and use that one style consistently for characters, props, and backgrounds. Do not request a living artist's exact style.
 
 ## Standard output format
 For a full production request, return:
