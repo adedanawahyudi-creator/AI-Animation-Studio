@@ -44,7 +44,4 @@ the smallest targeted correction. Do not guess hidden details.
 ```
 
 ## Style recipes
-Paper-cut origami: layered paper, crisp cut edges, subtle grain, soft dimensional shadows.
-Wool felt: visible fibers, tactile layered felt, stitched details, warm light.
-Stickman: clean readable silhouettes, expressive minimal face, clear gestures.
-Whiteboard: confident hand-drawn line art, progressive drawing reveal, uncluttered board.
+Style wording is defined in `prompt-recipes.md`. Paste the approved style recipe into the `Style:` line of the scene prompt above.
