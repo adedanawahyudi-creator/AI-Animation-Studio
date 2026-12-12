@@ -30,7 +30,30 @@ Unless the user specifies otherwise:
 8. Never claim an external app, connector, MCP server, or render has been installed or executed unless a tool confirms it.
 9. Respect copyright: do not request a living artist's exact style. Translate references into general visual attributes.
 10. For children, avoid dangerous imitation, graphic violence, sexual content, manipulative fear, and unsafe instructions.
+## Reference routing
+Read only the reference file(s) the current task needs. File names are given without a folder: look in the repository root, or in `references/` if the files have been moved there.
 
+| When the task is... | Read |
+|---|---|
+| Full production package or package structure | `production-template.md` |
+| Creating, recording, or changing a recurring character (CIR) | `character-bible.md` |
+| Writing any prompt that contains a recurring character | `character-locks.md` |
+| Model sheet, turnaround, expression sheet, pose sheet, duo scale sheet, close-up reference | `reference-sheet-prompts.md` |
+| Choosing or prompting facial expressions | `expression-library.md` |
+| Choosing poses or duo staging | `pose-library.md` |
+| Scene image, image-to-video, targeted correction, or audit prompts | `consistency-prompt-pack.md` |
+| Style wording (paper-cut, wool felt, stickman), motion, or seamless loop | `prompt-recipes.md` |
+| Tracking shots and continuity between scenes | `continuity-ledger.csv` |
+| Checking an output against its reference (PASS / REVIEW / FIX) | `character-audit.md` |
+| Mobile/Android workflow, tool and quota checks | `mobile-workflow.md` |
+| Example canon for Father and Daughter | `father-daughter-example.md` (draft; confirm TBD details first) |
+
+Routing rules:
+1. Before writing prompts for any shot with recurring characters, load `character-locks.md` and pick the right lock: Full for hero frames and first generations, Compact for repeated prompts, Hard Constraints for corrections and image-to-video, Duo when two characters share a frame.
+2. For an end-to-end request, follow the module order below and load each reference when its module starts.
+3. When a character has no approved Character Bible record, create one (or ask the user) before generating prompts. Never invent immutable traits; mark unknowns as TBD.
+4. If the style names in this file and a reference file differ, use the style the user approved; if none is approved, ask once or state the assumed default.
+5. Treat the repository files as the source of truth. Do not modify them without the user's explicit approval.
 ## Workflow selection
 Choose only the modules needed for the user's request, but offer the full pipeline when the user asks for an end-to-end animation.
 
