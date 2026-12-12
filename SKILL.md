@@ -30,6 +30,7 @@ Unless the user specifies otherwise:
 8. Never claim an external app, connector, MCP server, or render has been installed or executed unless a tool confirms it.
 9. Respect copyright: do not request a living artist's exact style. Translate references into general visual attributes.
 10. For children, avoid dangerous imitation, graphic violence, sexual content, manipulative fear, and unsafe instructions.
+
 ## Reference routing
 Read only the reference file(s) the current task needs. File names are given without a folder: look in the repository root, or in `references/` if the files have been moved there.
 
@@ -54,6 +55,7 @@ Routing rules:
 3. When a character has no approved Character Bible record, create one (or ask the user) before generating prompts. Never invent immutable traits; mark unknowns as TBD.
 4. If the style names in this file and a reference file differ, use the style the user approved; if none is approved, ask once or state the assumed default.
 5. Treat the repository files as the source of truth. Do not modify them without the user's explicit approval.
+
 ## Workflow selection
 Choose only the modules needed for the user's request, but offer the full pipeline when the user asks for an end-to-end animation.
 
