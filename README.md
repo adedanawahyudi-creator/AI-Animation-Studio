@@ -1,4 +1,4 @@
-# All-in-One Animation Skill v2.0
+# All-in-One Animation Skill v1.0
 Advanced Character Consistency System
 
 ## Package contents
