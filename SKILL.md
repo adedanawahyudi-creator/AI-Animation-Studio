@@ -43,7 +43,7 @@ Read only the reference file(s) the current task needs. File names are given wit
 | Choosing or prompting facial expressions | `expression-library.md` |
 | Choosing poses or duo staging | `pose-library.md` |
 | Scene image, image-to-video, targeted correction, or audit prompts | `consistency-prompt-pack.md` |
-| Style wording (all six styles), motion, or seamless loop | `prompt-recipes.md` | `prompt-recipes.md` |
+| Style wording (all six styles), motion, or seamless loop | `prompt-recipes.md` |
 | Tracking shots and continuity between scenes | `continuity-ledger.csv` |
 | Checking an output against its reference (PASS / REVIEW / FIX) | `character-audit.md` |
 | Mobile/Android workflow, tool and quota checks | `mobile-workflow.md` |
